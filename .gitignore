@@ -1,0 +1,13 @@
+# Temporary test artifacts
+_chromeprofile/
+_cp2/
+_cp3/
+_cp4/
+_*.png
+_*.py
+_debug.html
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

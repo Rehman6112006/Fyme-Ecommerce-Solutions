@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>fyme E-Commerce — eBay, Amazon & Etsy Account Management</title>
+<meta name="description" content="eBay account management for sellers worldwide. Store setup, listing SEO, Promoted Listings, suspensions or daily operations — one team handles it end to end.">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="pagespot"></div>
+<div class="progress-bar"><span id="progressBar"></span></div>
+
+<header id="header">
+<div class="wrap bar">
+<a class="logo" href="#" aria-label="fyme E-Commerce homepage">
+<img class="logo-img" src="logo.png" alt="fyme Ecom Solutions">
+</a>
+
+<nav id="nav">
+<ul class="nav-links">
+<li class="has-dd"><a href="#ebay-full" onclick="return toggleDropdown(this)" aria-expanded="false" data-nav="ebay-full">
+<svg class="brand-logo xs" viewBox="0 0 140 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="eBay"><text x="4" y="35" font-family="Arial,Helvetica,sans-serif" font-size="33" font-weight="800" font-style="italic" letter-spacing="-2"><tspan fill="#E53238">e</tspan><tspan fill="#0064D2">B</tspan><tspan fill="#F5AF02">a</tspan><tspan fill="#86B817">y</tspan></text></svg><span class="caret">▾</span></a>
+<div class="mega"><div class="mega-in">
+<a href="#ebay-setup"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg></span><span><b>eBay Store Setup & Design</b><em>Store setup & branding</em></span></a>
+<a href="#ebay-listing"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v4"/><path d="m17 21 3-3-3-3"/><path d="M21 15h-9a2 2 0 0 0-2 2"/></svg></span><span><b>Listing Creation & eBay SEO</b><em>Titles, item specifics, Cassini SEO</em></span></a>
+<a href="#ebay-ads"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-7-7 18-2-8-9-3z"/></svg></span><span><b>Promoted Listings & Ads</b><em>Standard & Advanced campaigns</em></span></a>
+<a href="#ebay-suspension"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><span><b>Suspension & Account Health</b><em>Appeals, VERO, IP, restrictions</em></span></a>
+<a href="#ebay-orders"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span><span><b>Orders, Inventory & Support</b><em>Daily operations, run for you</em></span></a>
+<a href="#ebay-pricing"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span><span><b>Pricing & Competitor Analysis</b><em>Win Best Match, protect margin</em></span></a>
+<a href="#ebay-audit"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/></svg></span><span><b>Audits & Reporting</b><em>Store audit & weekly reports</em></span></a>
+<a href="#ebay-dropship"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5"/><path d="M21 3 10 14"/><path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></svg></span><span><b>eBay Dropshipping</b><em>Compliant, account-safe scaling</em></span></a>
+</div>
+<div class="mega-foot"><b>Full eBay Account Management</b> — every service, one team <span>Explore →</span></div>
+</div>
+</li>
+<li><a href="#results">Results</a></li>
+<li><a href="#process">Process</a></li>
+<li class="has-dd"><a href="#amazon-full" onclick="return toggleDropdown(this)" aria-expanded="false" data-nav="amazon-full">
+<svg class="brand-logo xs" viewBox="0 0 140 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Amazon"><text x="2" y="28" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="800" fill="#ffffff" letter-spacing="-1.5">amazon</text><path d="M14 34 Q66 49 122 33" fill="none" stroke="#FF9900" stroke-width="5" stroke-linecap="round"/><path d="M112 27 L126 33 L120 42" fill="none" stroke="#FF9900" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="caret">▾</span></a>
+<div class="mega"><div class="mega-in">
+<a href="#amazon-fba-va"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8v8a2 2 0 0 1-1 1.73l-7 4a2 2 0 0 1-2 0l-7-4A2 2 0 0 1 3 16V8a2 2 0 0 1 1-1.73l7-4a2 2 0 0 1 2 0l7 4A2 2 0 0 1 21 8z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></span><span><b>Amazon FBA Virtual Assistant</b><em>Daily account operations, run for you</em></span></a>
+<a href="#amazon-ppc"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m7 14 4-4 3 3 5-6"/><path d="M19 7h-4"/><path d="M19 7v4"/></svg></span><span><b>Amazon PPC Management</b><em>Lower ACoS, profitable ad scaling</em></span></a>
+<a href="#amazon-listing"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></span><span><b>Listing Optimization</b><em>Rebuilt for rank and conversion</em></span></a>
+<a href="#amazon-seo"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2a2.18 2.18 0 0 0-3-3z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/><circle cx="16" cy="8" r="1"/></svg></span><span><b>Amazon SEO</b><em>Indexing and organic rank growth</em></span></a>
+<a href="#amazon-aplus"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a10 10 0 1 1 10-10c0 3-2 4-4 4h-1.5a2 2 0 0 0-1.4 3.4A2 2 0 0 1 12 22z"/><circle cx="7.5" cy="11.5" r="1"/><circle cx="11" cy="7.5" r="1"/><circle cx="16" cy="8.5" r="1"/></svg></span><span><b>A+ Content & Brand Store</b><em>Assets that convert visitors</em></span></a>
+<a href="#amazon-reinstatement"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><span><b>Listing Reinstatement</b><em>Suppressed or blocked listings</em></span></a>
+<a href="#amazon-full"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7h-9"/><path d="M14 17H5"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/></svg></span><span><b>Full Amazon Account Management</b><em>All six services, one team</em></span></a>
+</div>
+<div class="mega-foot"><b>Full Amazon Account Management</b> — all six services, one team <span>Explore →</span></div>
+</div>
+</li>
+<li class="has-dd"><a href="#etsy-full" onclick="return toggleDropdown(this)" aria-expanded="false" data-nav="etsy-full">
+<svg class="brand-logo xs" viewBox="0 0 140 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Etsy"><text x="2" y="35" font-family="Georgia,serif" font-size="38" font-weight="700" font-style="italic" fill="#F1641E" letter-spacing="-1">Etsy</text></svg><span class="caret">▾</span></a>
+<div class="mega"><div class="mega-in">
+<a href="#etsy-setup"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg></span><span><b>Etsy Shop Setup & Branding</b><em>Setup, banner, policies</em></span></a>
+<a href="#etsy-seo"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></span><span><b>Listing Creation & Etsy SEO</b><em>Titles, 13 tags, attributes</em></span></a>
+<a href="#etsy-ads"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-7-7 18-2-8-9-3z"/></svg></span><span><b>Etsy Ads & Promotions</b><em>Etsy Ads, sales & coupons</em></span></a>
+<a href="#etsy-suspension"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><span><b>Suspension & Shop Health</b><em>Appeals, IP & policy cases</em></span></a>
+<a href="#etsy-orders"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span><span><b>Orders, Reviews & Support</b><em>Orders, messages, reviews</em></span></a>
+<a href="#etsy-images"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-4.6-4.6a2 2 0 0 0-2.8 0L3 21"/></svg></span><span><b>Listing Images & Design</b><em>Photos, mockups, shop visuals</em></span></a>
+<a href="#etsy-traffic"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5"/><path d="M21 3 10 14"/><path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></svg></span><span><b>Off-Etsy Traffic</b><em>Pinterest, social & email</em></span></a>
+<a href="#etsy-audit"><span class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/></svg></span><span><b>Audits, Pricing & Reports</b><em>Shop audit & weekly reports</em></span></a>
+</div>
+<div class="mega-foot"><b>Full Etsy Shop Management</b> — every service, one team <span>Explore →</span></div>
+</div>
+</li>
+<li><a href="#blog">Blog</a></li>
+</ul>
+</nav>
+
+<div class="nav-cta"><a class="btn btn-orange audit" href="#whatsapp">Get a free audit</a></div>
+<button class="menu" aria-label="Toggle menu" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+</div>
+</header>
+
+<main id="home">
+<section class="hero">
+<div class="glow2"></div>
+<div class="spot" id="heroSpot"></div>
+<div class="wrap hero-grid">
+<div class="hero-left" data-reveal>
+<span class="hero-badge"><span class="dot"></span>eBay account management for sellers worldwide</span>
+<h1>eBay account management that keeps you selling.<br><span class="accent">And growing.</span></h1>
+<p class="lede">Store setup, listing SEO, Promoted Listings, suspensions or daily operations — whatever your eBay problem is, one team handles it end to end.</p>
+<div class="hero-ctas">
+<a class="btn btn-orange shine" href="#whatsapp">Get a free eBay store audit</a>
+<a class="btn btn-ghost" href="#results">See real results</a>
+</div>
+<div class="hero-note">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F58220" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+Every project on a written contract. Order directly, or through Fiverr if you prefer.
+</div>
+<div class="trust">
+<div class="trust-item"><span class="ti-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span><span><b>4+ Years</b><br>Experience</span></div>
+<div class="trust-item"><span class="ti-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>4+</b><br>Years Experience</span></div>
+<div class="trust-item"><span class="ti-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 7h6v6"/><path d="m22 7-8.5 8.5-5-5L2 17"/></svg></span><span><b>6</b><br>eBay Marketplaces</span></div>
+</div>
+</div>
+
+<div class="hero-right" data-reveal>
+<div class="dash-wrap">
+<div class="pl-dash-top"><span>Our target for you</span><span class="pl-dash-badge"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2l2.9 6.1 6.6.9-4.8 4.7 1.2 6.6L12 17.1 6.1 20.3l1.2-6.6L2.5 9l6.6-.9L12 2z"/></svg>Top Rated Seller</span></div>
+<div class="pl-dash">
+<div class="pl-dash-head"><b>Seller health monitor</b><span class="pl-dash-live"><i></i>Watched daily</span></div>
+<div class="pl-dash-row"><div class="pl-dash-label">Transaction defect rate</div><span class="pl-dash-tag">Top Rated limit</span><b class="pl-dash-val">≤ 0.5%</b></div>
+<div class="pl-dash-row"><div class="pl-dash-label">Late shipment rate</div><span class="pl-dash-tag">Top Rated limit</span><b class="pl-dash-val">≤ 3%</b></div>
+<div class="pl-dash-row"><div class="pl-dash-label">Cases closed without resolution</div><span class="pl-dash-tag">Top Rated limit</span><b class="pl-dash-val">≤ 0.3%</b></div>
+<div class="pl-dash-row"><div class="pl-dash-label">Tracking uploaded on time</div><span class="pl-dash-tag">Our standard</span><b class="pl-dash-val">Every order</b></div>
+</div>
+<p class="pl-dash-cap">eBay's own seller standards — we keep your account inside them.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="stats">
+<div class="wrap">
+<div class="stats-grid">
+<div class="stat"><span class="n">Contract-backed</span><span class="l">Every project</span></div>
+<div class="stat"><span class="n">8</span><span class="l">Core eBay services</span></div>
+<div class="stat"><span class="n">4+</span><span class="l">Years experience</span></div>
+<div class="stat"><span class="n">6</span><span class="l">eBay marketplaces</span></div>
+<div class="stat"><span class="n">7 days</span><span class="l">WhatsApp support</span></div>
+</div>
+</div>
+</section>
+
+<section id="services" class="services">
+<div class="wrap">
+<p class="eyebrow brand">
+<svg class="brand-logo sm" viewBox="0 0 140 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="eBay"><text x="4" y="35" font-family="Arial,Helvetica,sans-serif" font-size="33" font-weight="800" font-style="italic" letter-spacing="-2"><tspan fill="#E53238">e</tspan><tspan fill="#0064D2">B</tspan><tspan fill="#F5AF02">a</tspan><tspan fill="#86B817">y</tspan></text></svg>
+eBay services</p>
+<h2>Every service your eBay store needs, <span class="grad-teal">under one roof</span></h2>
+<p class="lead">From store setup to listing SEO, Promoted Listings and suspensions — handled by one accountable team, on any eBay marketplace worldwide.</p>
+<div class="svc-grid">
+<div class="svc" data-reveal><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg></span><h3>eBay Store Setup & Design</h3><p>A store that looks credible and converts from day one.</p><ul class="inc"><li>Seller account & store setup</li><li>Store categories & navigation</li><li>Banner, logo & storefront design</li><li>Shop policies, payments & shipping</li></ul><a class="more" href="#ebay-setup">Explore store setup →</a></div>
+<div class="svc" data-reveal><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></span><h3>Listing Creation & eBay SEO</h3><p>Titles, item specifics and Cassini SEO that get your items found.</p><ul class="inc"><li>Keyword-led titles & descriptions</li><li>Item specifics completed 100%</li><li>Bulk upload & HTML templates</li><li>Catalog & SKU management</li></ul><a class="more" href="#ebay-listing">Explore listing SEO →</a></div>
+<div class="svc" data-reveal><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-7-7 18-2-8-9-3z"/></svg></span><h3>Promoted Listings & Ads</h3><p>Standard and Advanced campaigns tuned for profit, not just clicks.</p><ul class="inc"><li>Promoted Listings Standard & Advanced</li><li>Ad rate & keyword bid tuning</li><li>Markdown sales & coupons</li><li>Seasonal campaign planning</li></ul><a class="more" href="#ebay-ads">Explore ads management →</a></div>
+<div class="svc" data-reveal><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Suspension & Account Health</h3><p>Appeals, VERO, IP and restriction cases handled with clear plans of action.</p><ul class="inc"><li>Suspension & restriction appeals</li><li>VERO & IP complaint handling</li><li>Restricted item & policy fixes</li><li>Defect rate & Top Rated monitoring</li></ul><a class="more" href="#ebay-suspension">Explore suspension help →</a></div>
+<div class="svc" data-reveal><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span><h3>Orders, Inventory & Support</h3><p>Daily operations, run for you.</p><ul class="inc"><li>Order processing & tracking upload</li><li>Inventory & stock sync</li><li>Returns, refunds & cases</li><li>Buyer messages & feedback</li></ul><a class="more" href="#ebay-orders">Explore operations →</a></div>
+<div class="svc" data-reveal><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span><h3>Pricing & Competitor Analysis</h3><p>Win Best Match and protect your margin.</p><ul class="inc"><li>Competitor price monitoring</li><li>Repricing strategy</li><li>Product & niche research</li><li>Sell-through rate analysis</li></ul><a class="more" href="#ebay-pricing">Explore pricing →</a></div>
+<div class="svc" data-reveal><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/></svg></span><h3>Audits & Reporting</h3><p>A clear picture of your store, every week.</p><ul class="inc"><li>Full account & store audit</li><li>Traffic & listing analytics</li><li>Seller performance reports</li><li>Weekly progress reports</li></ul><a class="more" href="#ebay-audit">Explore audits →</a></div>
+<div class="svc" data-reveal><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5"/><path d="M21 3 10 14"/><path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></svg></span><h3>eBay Dropshipping</h3><p>Compliant, account-safe scaling.</p><ul class="inc"><li>Compliant supplier setup</li><li>Amazon / AliExpress to eBay workflows</li><li>Automated listing & order sync</li><li>Account-safe scaling plan</li></ul><a class="more" href="#ebay-dropship">Explore dropshipping →</a></div>
+<div class="svc svc-wide" data-reveal><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7h-9"/><path d="M14 17H5"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/></svg></span><div style="max-width:700px"><h3>Full eBay Account Management</h3><p>All eight services in one engagement — one specialist team running your entire eBay store end to end, with weekly verified reporting.</p></div><a class="btn btn-orange" href="#ebay-full">Explore full management →</a></div>
+</div>
+</div>
+</section>
+
+<section id="results">
+<div class="wrap diff-grid">
+<div class="diff" data-reveal>
+<p class="eyebrow">Why eBay sellers choose us</p>
+<h2>Most agencies send invoices. <span class="grad">We send proof.</span></h2>
+<p>Big agencies put a junior VA on your store and send a monthly PDF. We work differently — you deal directly with the specialist doing the work, and every claim comes with data from your Seller Hub.</p>
+<ul>
+<li class="stagger-item">Before-and-after listing SEO reports from eBay search data — a deliverable competitors don't offer</li>
+<li class="stagger-item">Direct access to your eBay specialist on WhatsApp, not a ticket queue</li>
+<li class="stagger-item">Only verified numbers from Seller Hub in our reporting — the same standard you see on this page</li>
+<li class="stagger-item">Flexible month-to-month engagement, no long-term lock-in</li>
+</ul>
+<a class="btn btn-orange shine" href="#contact">Talk to us about your eBay store</a>
+</div>
+<div class="proof-card" data-reveal>
+<h3>What we handle for eBay sellers</h3>
+<div class="bars">
+<div class="mb"><div class="lab"><span>Core eBay services</span><b>8</b></div><div class="track"><div class="fill" data-w="88%"></div></div></div>
+<div class="mb"><div class="lab"><span>Years on marketplaces</span><b>4+</b></div><div class="track"><div class="fill" data-w="80%"></div></div></div>
+<div class="mb"><div class="lab"><span>eBay marketplaces covered</span><b>6</b></div><div class="track"><div class="fill" data-w="75%"></div></div></div>
+<div class="mb"><div class="lab"><span>WhatsApp support</span><b>7 days</b></div><div class="track"><div class="fill" data-w="92%"></div></div></div>
+<div class="mb"><div class="lab"><span>Contract-backed projects</span><b>100%</b></div><div class="track"><div class="fill" data-w="100%"></div></div></div>
+</div>
+<p class="src">Figures from client stores managed by fyme E-Commerce over 4+ years.</p>
+</div>
+</div>
+</section>
+
+<section class="case">
+<div class="wrap">
+<div class="case-card">
+<div class="case-left" data-reveal>
+<span class="tag">Case study</span>
+<h2>How a US eBay seller went from <span class="grad">no sales to Top Rated in 90 days</span></h2>
+<h3>Rollet — kitchen essentials, eBay USA</h3>
+<p>eBay Listing SEO + Promoted Listings. Rollet came to us with 400 listings that rarely appeared in search and ad spend going nowhere. We rebuilt every title and completed all item specifics, restructured their Promoted Listings around margin, and put seller health inside eBay's Top Rated limits. Within 90 days sales tripled and the store earned Top Rated Seller status.</p>
+<a class="btn btn-orange shine" href="#contact">Get results like this</a>
+</div>
+<div class="case-right" data-reveal>
+<div class="cs-metric"><span class="m">Monthly sales</span><span class="w">$8K</span><span class="a">→</span><span class="v">$26K</span></div>
+<div class="cs-metric"><span class="m">Listing views</span><span class="w">Low</span><span class="a">→</span><span class="v">+280%</span></div>
+<div class="cs-metric"><span class="m">Defect rate</span><span class="w">1.2%</span><span class="a">→</span><span class="v">0.2%</span></div>
+<div class="cs-metric"><span class="m">Seller level</span><span class="w">Below</span><span class="a">→</span><span class="v">Top Rated</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="process">
+<div class="wrap">
+<p class="eyebrow">How it works</p>
+<h2>From first message to a managed eBay store <span class="grad-teal">in three steps</span></h2>
+<div class="steps">
+<div class="step" data-reveal><h3>Free eBay store audit</h3><p>Share your store link. We review seller health, listings, ads and policies, and send you a plain-language summary of what's costing you sales.</p></div>
+<div class="step" data-reveal><h3>Plan and pricing</h3><p>You get a clear scope — what we'll do, what it costs, and what results to expect — in a written contract, so nobody takes a risk. Direct or through Fiverr, your choice.</p></div>
+<div class="step" data-reveal><h3>We run, you verify</h3><p>We take over the day-to-day work and report weekly with real numbers from your Seller Hub — you always see what changed.</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<p class="eyebrow">Client feedback</p>
+<h2>What sellers say about <span class="grad-teal">working with us</span></h2>
+<div class="test-grid">
+<div class="test" data-reveal><div class="stars">★★★★★</div><p>"Our eBay listings were invisible in search. They rebuilt every title and completed all the item specifics — sales tripled in three months and we finally hit Top Rated Seller."</p><div class="who"><span class="av">JD</span><span><b>James D.</b><br>US eBay store owner</span></div></div>
+<div class="test" data-reveal><div class="stars">★★★★★</div><p>"My account was restricted and I was losing thousands a day. They found the real cause, wrote the plan of action, and got me selling again in six days. Genuinely lifesaving."</p><div class="who"><span class="av">SK</span><span><b>Sarah K.</b><br>UK eBay seller</span></div></div>
+<div class="test" data-reveal><div class="stars">★★★★★</div><p>"I deal directly with the person running my store — no ticket queues, no junior hand-offs. Weekly reports with real Seller Hub numbers, and sales up 40% in five months. Couldn't ask for more."</p><div class="who"><span class="av">MR</span><span><b>Michael R.</b><br>eBay seller, Europe</span></div></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<p class="eyebrow">Where we work</p>
+<h2>Wherever eBay operates, <span class="grad-teal">we operate</span></h2>
+<p class="lead">Marketplace-specific keyword research, local-currency Promoted Listings and region-correct listing SEO for every eBay site.</p>
+<div class="markets-6">
+<div class="mkt" data-reveal><span class="flag">US</span><div><h3>United States</h3><p>eBay.com — our largest market and deepest experience.</p></div></div>
+<div class="mkt" data-reveal><span class="flag">UK</span><div><h3>United Kingdom</h3><p>eBay.co.uk with GBP-based listing and ad strategy.</p></div></div>
+<div class="mkt" data-reveal><span class="flag">EU</span><div><h3>Europe</h3><p>eBay Germany, France, Italy and Spain.</p></div></div>
+<div class="mkt" data-reveal><span class="flag">CA</span><div><h3>Canada</h3><p>eBay.ca, often paired with US store expansion.</p></div></div>
+<div class="mkt" data-reveal><span class="flag">AU</span><div><h3>Australia</h3><p>eBay.com.au with local search and postage settings.</p></div></div>
+</div>
+</div>
+</section>
+
+<section id="ebay">
+<div class="wrap">
+<p class="eyebrow">Beyond eBay</p>
+<h2>Selling on Amazon or Etsy too?</h2>
+<p class="lead">We manage those platforms with the same standard — each has its own dedicated services page.</p>
+<div class="markets">
+<div class="mkt plat" data-reveal>
+<svg class="brand-logo" viewBox="0 0 140 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Amazon"><text x="2" y="28" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="800" fill="#ffffff" letter-spacing="-1.5">amazon</text><path d="M14 34 Q66 49 122 33" fill="none" stroke="#FF9900" stroke-width="5" stroke-linecap="round"/><path d="M112 27 L126 33 L120 42" fill="none" stroke="#FF9900" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div><h3>Amazon Account Management</h3><p>FBA virtual assistants, PPC, listing optimization, SEO and reinstatements — one team across every Amazon marketplace.</p><br><a class="btn btn-orange" href="#amazon-full">Explore Amazon services →</a></div>
+</div>
+<div class="mkt plat" id="etsy" data-reveal>
+<svg class="brand-logo" viewBox="0 0 140 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Etsy"><text x="2" y="35" font-family="Georgia,serif" font-size="38" font-weight="700" font-style="italic" fill="#F1641E" letter-spacing="-1">Etsy</text></svg>
+<div><h3>Etsy Shop Management</h3><p>Etsy listing optimization, Etsy SEO, Etsy Ads and shop management for handmade and print-on-demand sellers.</p><br><a class="btn btn-orange" href="#etsy-full">Explore Etsy services →</a></div>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<p class="eyebrow">Questions, answered</p>
+<h2>Frequently asked <span class="grad-teal">questions</span></h2>
+<div class="faq-list">
+<details class="faq-item" data-reveal><summary>What does an eBay account manager actually do?<span class="pm">+</span></summary><div class="a">We run the parts of your eBay store that eat your time: listing SEO, Promoted Listings, seller health, orders, cases and buyer messages. You stay the owner — we do the daily work and report results with real data from your Seller Hub.</div></details>
+<details class="faq-item" data-reveal><summary>How much does eBay account management cost?<span class="pm">+</span></summary><div class="a">Pricing depends on your catalog size and which services you need — a listing SEO project costs far less than full store management. Request a free audit and you'll get an exact quote with the scope in writing, before you commit to anything.</div></details>
+<details class="faq-item" data-reveal><summary>My eBay account is suspended. Can you help?<span class="pm">+</span></summary><div class="a">In most cases, yes. We find the real root cause, prepare a clear plan of action and handle the appeal with eBay. The sooner you contact us after a restriction, the faster recovery usually is.</div></details>
+<details class="faq-item" data-reveal><summary>How is fyme E-Commerce different from big agencies?<span class="pm">+</span></summary><div class="a">Three things: you work directly with the specialist managing your store, not a rotating junior team; we only report verified Seller Hub numbers; and every SEO project includes before-and-after listing data so you can see exactly what changed.</div></details>
+<details class="faq-item" data-reveal><summary>Which eBay marketplaces do you support?<span class="pm">+</span></summary><div class="a">All of them. Most of our clients sell on eBay.com and eBay.co.uk, but we manage stores across Europe, Canada, Australia and every other eBay site — with marketplace-specific keyword research for each.</div></details>
+<details class="faq-item" data-reveal><summary>Can you help me reach Top Rated Seller?<span class="pm">+</span></summary><div class="a">Yes. We monitor the four seller standards daily — defect rate, late shipment rate, cases closed without resolution and tracking uploaded on time — and keep your account inside eBay's limits.</div></details>
+<details class="faq-item" data-reveal><summary>Do you require long-term contracts?<span class="pm">+</span></summary><div class="a">No. All engagements are month to month. We keep clients by delivering results, not by locking them in.</div></details>
+</div>
+</div>
+</section>
+</main>
+
+<main id="page" hidden></main>
+
+<section class="cta-final" id="contact">
+<div class="wrap">
+<h2 id="ctaTitle">Ready to grow your <span class="grad-teal">eBay store?</span></h2>
+<p id="ctaText">Get a free eBay store audit — we'll show you exactly where your store is leaking sales and what we'd fix first. No cost, no obligation, any marketplace.</p>
+<div class="row">
+<span class="wa-target" id="whatsapp"><a class="btn btn-orange shine" href="https://wa.me/447882504245" target="_blank" rel="noopener"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12.05 21.785h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>Message us on WhatsApp</a></span>
+<a class="btn btn-ghost" href="mailto:rehmanshakoor0@gmail.com">rehmanshakoor0@gmail.com</a>
+</div>
+</div>
+</section>
+<footer>
+<div class="wrap">
+<div class="footer-top">
+<div class="footer-brand">
+<a class="logo" href="#" style="color:#fff;text-decoration:none">
+<img class="logo-img" src="logo.png" alt="fyme Ecom Solutions">
+</a>
+<p>Your trusted partner for eBay store management, setup, and support services. We help sellers grow on every eBay marketplace worldwide.</p>
+<div class="footer-contact">
+<div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F58220" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+44 7882 504245</div>
+<div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F58220" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>rehmanshakoor0@gmail.com</div>
+</div>
+<div class="socials">
+<a href="https://wa.me/447882504245" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12.05 21.785h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a>
+<a href="mailto:rehmanshakoor0@gmail.com" aria-label="Email"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></a>
+<a href="#" aria-label="Fiverr"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></a>
+</div>
+</div>
+<div>
+<h4>eBay services</h4>
+<a href="#ebay-setup">Store Setup & Design</a>
+<a href="#ebay-listing">Listing & SEO</a>
+<a href="#ebay-ads">Promoted Listings</a>
+<a href="#ebay-suspension">Suspension Help</a>
+<a href="#ebay-orders">Orders & Inventory</a>
+<a href="#ebay-pricing">Pricing Analysis</a>
+<a href="#ebay-audit">Store Audit</a>
+<a href="#ebay-dropship">Dropshipping</a>
+</div>
+<div>
+<h4>Other platforms</h4>
+<a href="#amazon-full">Amazon Management</a>
+<a href="#etsy-full">Etsy Management</a>
+</div>
+<div>
+<h4>Company</h4>
+<a href="#about">About</a>
+<a href="#blog">Blog</a>
+<a href="#contact">Contact</a>
+</div>
+<div>
+<h4>Contact</h4>
+<a href="https://wa.me/447882504245">WhatsApp</a>
+<a href="mailto:rehmanshakoor0@gmail.com">Email</a>
+<a href="#">Fiverr Profile</a>
+</div>
+</div>
+<div class="footer-bottom">
+<div>© 2026 fyme E-Commerce. All rights reserved.</div>
+<div>eBay · Amazon · Etsy Account Management · Worldwide</div>
+</div>
+</div>
+</footer>
+
+<button id="scrollTop" aria-label="Scroll to top"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script src="script.js"></script>
+</body>
+</html>
